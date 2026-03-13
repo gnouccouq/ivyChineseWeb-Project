@@ -1,0 +1,42 @@
+:root {
+    --primary: #b91c1c; /* Đỏ đô */
+    --accent: #facc15;  /* Vàng kim */
+    --dark: #1e1b4b;
+    --glass: rgba(255, 255, 255, 0.85);
+    --shadow: 0 8px 32px rgba(185, 28, 28, 0.15);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #fff5f5;
+    margin: 0;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+header {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky; top: 0; z-index: 100;
+    border-bottom: 2px solid var(--primary);
+}
+
+.logo {
+    font-size: 24px; font-weight: 900; color: var(--primary);
+}
+
+.logo span { color: var(--accent); margin-left: 5px; }
+
+.btn-login {
+    background: var(--primary); color: white; border: none;
+    padding: 10px 20px; border-radius: 50px; cursor: pointer;
+    font-weight: bold; transition: 0.3s;
+}
+
+.btn-login:hover { transform: scale(1.05); background: var(--dark); }
+
+.course-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; padding: 40px 0;
+}
