@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ivyChinese - Tiếng Trung Giao Tiếp</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">ivyChinese<span>中文</span></div>
+            <div id="auth-status">
+                <button id="loginBtn" class="btn-login"><i class="fab fa-google"></i> Đăng nhập</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 data-aos="fade-down">Học Tiếng Trung Cùng ivyChinese</h1>
+            <p data-aos="fade-up">Giao diện chuẩn - Dữ liệu thực - Trải nghiệm mới</p>
+        </section>
+
+        <section class="container">
+            <div id="course-grid" class="course-grid">
+                </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script type="module" src="../js/config.js"></script>
+    <script type="module" src="../js/auth.js"></script>
+    <script type="module" src="../js/database.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>

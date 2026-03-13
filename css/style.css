@@ -1,0 +1,25 @@
+:root {
+    --primary: #b91c1c; /* Đỏ đặc trưng */
+    --accent: #facc15;  /* Vàng kim */
+    --bg: #fffcf2;
+}
+
+body { background: var(--bg); font-family: 'Roboto', sans-serif; margin:0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+header {
+    background: white; padding: 15px 0; border-bottom: 3px solid var(--primary);
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.logo { font-size: 26px; font-weight: 900; color: var(--primary); }
+.logo span { color: #555; font-size: 18px; margin-left: 5px; }
+
+.user-avatar { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--primary); }
+.user-profile { display: flex; align-items: center; gap: 10px; }
+
+.btn-login, .btn-logout {
+    padding: 8px 20px; border-radius: 5px; cursor: pointer; font-weight: bold; border: none;
+}
+.btn-login { background: var(--primary); color: white; }
+.btn-logout { background: #eee; color: #333; }
